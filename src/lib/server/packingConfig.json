@@ -1,0 +1,41 @@
+{
+	"itemProtection": {
+		"paddingMm": 10,
+		"betweenItemsMm": 2.5
+	},
+	"boxProtection": {
+		"wallClearanceMm": 10,
+		"topBottomClearanceMm": 10
+	},
+	"packingMaterial": {
+		"baseWeightGrams": 30,
+		"minimumWeightGrams": 50,
+		"voidFillDensityGramsPerLiter": 8
+	},
+	"boxes": [
+		{
+			"id": "small",
+			"name": "Small Box",
+			"widthMm": 152.4,
+			"heightMm": 152.4,
+			"depthMm": 101.6,
+			"maxWeightGrams": 2000
+		},
+		{
+			"id": "medium",
+			"name": "Medium Box",
+			"widthMm": 304.8,
+			"heightMm": 228.6,
+			"depthMm": 152.4,
+			"maxWeightGrams": 5000
+		},
+		{
+			"id": "large",
+			"name": "Large Box",
+			"widthMm": 355.6,
+			"heightMm": 355.6,
+			"depthMm": 355.6,
+			"maxWeightGrams": 10000
+		}
+	]
+}

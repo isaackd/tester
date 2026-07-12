@@ -1,0 +1,52 @@
+FROM node:24-trixie
+
+ARG TARGETARCH
+ARG TARGETOS
+
+# === Install PrusaSlicer ===
+RUN echo "Downloading PrusaSlicer binary for $TARGETOS / $TARGETARCH"
+
+RUN if [ "$TARGETARCH" = "amd64" ]; then \
+        curl -L -o /usr/local/bin/PrusaSlicer https://github.com/isaackd/prusaslicer-binaries/releases/download/v2.9.3/prusa-slicer-linux-amd64 \
+        && curl -L -o /usr/local/bin/OCCTWrapper.so https://github.com/isaackd/prusaslicer-binaries/releases/download/v2.9.3/OCCTWrapper-linux-amd64.so; \
+    elif [ "$TARGETARCH" = "arm64" ]; then \
+        curl -L -o /usr/local/bin/PrusaSlicer https://github.com/isaackd/prusaslicer-binaries/releases/download/v2.9.3/prusa-slicer-linux-arm64 \
+        && curl -L -o /usr/local/bin/OCCTWrapper.so https://github.com/isaackd/prusaslicer-binaries/releases/download/v2.9.3/OCCTWrapper-linux-arm64.so; \
+    else \
+        echo "Unsupported architecture: $TARGETARCH" && exit 1; \
+    fi \ 
+  && chmod +x /usr/local/bin/PrusaSlicer
+
+ # === Install stl-thumb ===
+RUN echo "Downloading stl-thumb binary for $TARGETOS / $TARGETARCH"
+
+RUN if [ "$TARGETARCH" = "amd64" ]; then \
+        curl -L -o /tmp/stl-thumb.deb https://github.com/unlimitedbacon/stl-thumb/releases/download/v0.5.0/stl-thumb_0.5.0_amd64.deb; \
+    elif [ "$TARGETARCH" = "arm64" ]; then \
+        curl -L -o /tmp/stl-thumb.deb https://github.com/unlimitedbacon/stl-thumb/releases/download/v0.5.0/stl-thumb_0.5.0_arm64.deb; \
+    else \
+        echo "Unsupported architecture: $TARGETARCH" && exit 1; \
+    fi
+
+RUN dpkg-deb -x /tmp/stl-thumb.deb /tmp \
+    && cp /tmp/usr/bin/stl-thumb /usr/local/bin/stl-thumb \
+    && rm -rf /tmp/usr \
+    && chmod +x /usr/local/bin/stl-thumb
+
+# Set working directory
+WORKDIR /app
+
+# Copy package files first for caching
+COPY package.json package-lock.json* ./ 
+
+# Install dependencies
+RUN npm ci
+
+# Copy source code
+COPY . .
+
+# Expose port for dev server
+EXPOSE 5173
+
+# Start SvelteKit dev server
+CMD ["npm", "run", "dev", "--", "--host"]

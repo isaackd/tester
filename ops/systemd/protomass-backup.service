@@ -1,0 +1,13 @@
+[Unit]
+Description=Protomass restic backup
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+EnvironmentFile=/etc/protomass/restic.env
+ExecStart=/opt/protomass/app/scripts/backup-protomass.sh
+
+[Install]
+WantedBy=multi-user.target

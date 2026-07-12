@@ -1,0 +1,159 @@
+[
+	{
+		"id": "pla",
+		"title": "PLA",
+		"shortTitle": "PLA",
+		"description": "The simplest low-cost option for clean-looking parts that do not need much heat or impact resistance.",
+		"bestFor": "Concept models, fit checks, display parts",
+		"pricePerMm3": 0.0000248,
+		"densityGramsPerCm3": 1.24,
+		"extra": {
+			"tags": ["Many colors", "Rigid", "Biodegradable"],
+			"availableColors": [
+				{ "name": "White", "hex": "#f8fafc" },
+				{ "name": "Black", "hex": "#0a0a0a" },
+				{ "name": "Red", "hex": "#dc2626" },
+				{ "name": "Blue", "hex": "#2563eb" },
+				{ "name": "Gray", "hex": "#64748b" },
+				{ "name": "Green", "hex": "#16a34a" },
+				{ "name": "Yellow", "hex": "#eab308" },
+				{ "name": "Orange", "hex": "#ea580c" }
+			],
+			"whenToChoose": [
+				"Start with PLA when the part is mainly for proving shape, size, or appearance.",
+				"Choose it over PETG or ABS when you want a lower-cost print with crisp detail.",
+				"Avoid it for hot environments, car interiors, or parts that may be bent or knocked around."
+			]
+		}
+	},
+	{
+		"id": "petg",
+		"title": "PETG",
+		"shortTitle": "PETG",
+		"description": "A practical step up from PLA for parts that need toughness, some give, and better moisture resistance.",
+		"bestFor": "Brackets, covers, containers, everyday-use parts",
+		"pricePerMm3": 0.00002794,
+		"densityGramsPerCm3": 1.27,
+		"extra": {
+			"tags": ["Durable", "Semi-flexible", "Moisture resistant"],
+			"availableColors": [
+				{ "name": "White", "hex": "#f8fafc" },
+				{ "name": "Black", "hex": "#0a0a0a" },
+				{ "name": "Red", "hex": "#dc2626" },
+				{ "name": "Blue", "hex": "#2563eb" },
+				{ "name": "Gray", "hex": "#64748b" },
+				{ "name": "Green", "hex": "#16a34a" },
+				{ "name": "Yellow", "hex": "#eab308" },
+				{ "name": "Orange", "hex": "#ea580c" }
+			],
+			"whenToChoose": [
+				"Choose PETG when PLA feels too brittle but you do not need the higher-end performance of nylon composites.",
+				"It works well for shop fixtures, splash-prone parts, and clips that benefit from a little flex.",
+				"Use it for functional indoor parts; move to ASA for sun exposure or PAHT-CF for heavier loads."
+			]
+		}
+	},
+	{
+		"id": "abs",
+		"title": "ABS",
+		"shortTitle": "ABS",
+		"description": "A tougher engineering plastic for hard-use indoor parts that need better impact and heat resistance than PLA.",
+		"bestFor": "Tooling, enclosures, mechanical housings",
+		"pricePerMm3": 0.0000208,
+		"densityGramsPerCm3": 1.04,
+		"extra": {
+			"tags": ["Strong", "Impact-resistant", "Engineering use"],
+			"availableColors": [
+				{ "name": "White", "hex": "#f8fafc" },
+				{ "name": "Blue", "hex": "#2563eb" },
+				{ "name": "Red", "hex": "#dc2626" },
+				{ "name": "Gray", "hex": "#64748b" }
+			],
+			"whenToChoose": [
+				"Choose ABS for indoor parts that may get bumped, handled often, or sit near moderate heat.",
+				"It is a better fit than PLA for utility parts and a better fit than ASA when weather resistance is not needed.",
+				"Use it for enclosures and mechanical covers rather than fine cosmetic models."
+			]
+		}
+	},
+	{
+		"id": "asa",
+		"title": "ASA",
+		"shortTitle": "ASA",
+		"description": "An outdoor-ready alternative to ABS that handles sunlight and weather far better over time.",
+		"bestFor": "Outdoor brackets, housings, fixtures, covers",
+		"pricePerMm3": 0.0000265,
+		"densityGramsPerCm3": 1.07,
+		"extra": {
+			"tags": ["Durable", "Outdoor", "UV resistant"],
+			"availableColors": [
+				{ "name": "White", "hex": "#f8fafc" },
+				{ "name": "Blue", "hex": "#2563eb" },
+				{ "name": "Red", "hex": "#dc2626" },
+				{ "name": "Gray", "hex": "#64748b" }
+			],
+			"whenToChoose": [
+				"Choose ASA instead of ABS when the part will live outside or near regular UV exposure.",
+				"It is a strong choice for exterior mounts, signs, and housings that need to keep their properties over time.",
+				"Use it when weather durability matters more than maximizing detail or minimizing cost."
+			]
+		}
+	},
+	{
+		"id": "paht_cf",
+		"title": "PAHT-CF",
+		"shortTitle": "PAHT-CF",
+		"description": "A premium structural material for parts that need high stiffness, heat resistance, and low deflection under load.",
+		"bestFor": "Jigs, fixtures, load-bearing parts",
+		"pricePerMm3": 0.0000848,
+		"densityGramsPerCm3": 1.2,
+		"extra": {
+			"tags": ["Strong", "Heat-resistant", "Industrial"],
+			"availableColors": [{ "name": "Black", "hex": "#0a0a0a" }],
+			"whenToChoose": [
+				"Choose PAHT-CF when the part has a real mechanical job to do, not just a visual or light-duty one.",
+				"It is the better option for rigid fixtures, structural brackets, and parts exposed to heat or repeated stress."
+			]
+		}
+	},
+	{
+		"id": "clear_resin",
+		"title": "Clear Resin",
+		"shortTitle": "Clear",
+		"description": "A high-detail resin for smooth transparent parts where appearance and light transmission matter most.",
+		"bestFor": "Display pieces, light guides, clear cosmetic parts",
+		"pricePerMm3": 0.000066,
+		"densityGramsPerCm3": 1.12,
+		"extra": {
+			"tags": ["High detail", "Transparent", "Smooth"],
+			"availableColors": [{ "name": "Clear", "hex": "#f8fbff" }],
+			"whenToChoose": [
+				"Choose clear resin when you need transparency, fine detail, or a polished surface finish.",
+				"It makes more sense than filament materials for presentation models, light pipes, and visual samples.",
+				"It is best for visual quality, not for parts that need impact resistance, flexibility, or heavy-duty use."
+			]
+		}
+	},
+	{
+		"id": "abs_resin",
+		"title": "ABS-like Resin",
+		"shortTitle": "ABS-Resin",
+		"description": "A detail-first resin for small precise parts with sharp edges and a smooth surface finish.",
+		"bestFor": "Miniatures, small housings, presentation prototypes",
+		"pricePerMm3": 0.000077,
+		"densityGramsPerCm3": 1.15,
+		"extra": {
+			"tags": ["High-detail", "Rigid", "Precise"],
+			"availableColors": [
+				{ "name": "Black", "hex": "#0a0a0a" },
+				{ "name": "White", "hex": "#f8fafc" },
+				{ "name": "Gray", "hex": "#64748b" }
+			],
+			"whenToChoose": [
+				"Choose ABS-like resin when the part is small, intricate, or needs a cleaner surface than FDM materials usually give.",
+				"It is a better fit than PLA, PETG, or ABS for miniatures, cosmetic mockups, and fine geometry.",
+				"This material stands out more for detail and surface finish."
+			]
+		}
+	}
+]

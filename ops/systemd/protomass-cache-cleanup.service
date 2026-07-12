@@ -1,0 +1,10 @@
+[Unit]
+Description=Protomass cache cleanup
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/opt/protomass/app/scripts/cleanup-protomass-cache.sh
+
+[Install]
+WantedBy=multi-user.target

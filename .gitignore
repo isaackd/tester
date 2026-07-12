@@ -1,0 +1,37 @@
+node_modules
+
+# Output
+.output
+.vercel
+.netlify
+.wrangler
+/.svelte-kit
+/build
+/test-results/
+
+# OS
+.DS_Store
+Thumbs.db
+
+.tmp
+.thumbnails
+.order-photos
+
+# Env
+.env
+.env.*
+!.env.example
+!.env.production.example
+!.env.test
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# DB
+*.db
+*.db-shm
+*.db-wal
+
+# Playwright local state
+.playwright/e2e-test-environment.json

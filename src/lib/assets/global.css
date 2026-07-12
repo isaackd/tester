@@ -1,0 +1,122 @@
+:root {
+	font-family:
+		system-ui,
+		-apple-system,
+		BlinkMacSystemFont,
+		"Segoe UI",
+		Roboto,
+		Oxygen,
+		Ubuntu,
+		Cantarell,
+		"Open Sans",
+		"Helvetica Neue",
+		sans-serif;
+
+	/* line-height: 150%; */
+
+	color: #080522;
+
+	/* scrollbar-gutter: stable; */
+}
+
+/* html {
+	scroll-behavior: smooth;
+} */
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	min-width: 350px;
+	/* max-width: 524px; */
+	margin: 0;
+}
+
+a {
+	color: inherit;
+}
+
+button {
+	background-color: #f1f1f1;
+	border: none;
+	padding: 0.875rem 1rem;
+	font-size: 14px;
+	border-radius: 8px;
+
+	cursor: pointer;
+	transition: 250ms background-color;
+}
+
+button:hover {
+	background-color: #ebeaea;
+}
+
+button:active {
+	background-color: #dddddd;
+}
+
+button.primary {
+	background: linear-gradient(to right, #414ff4, #2433e2);
+	color: white;
+	/* padding-top: 20px;
+	padding-bottom: 20px; */
+	/* border-radius: 24px; */
+	/* font-size: 1rem; */
+	font-weight: 500;
+}
+
+button[disabled] {
+	opacity: 0.25;
+	cursor: default;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+	padding: 1rem;
+	border: 1px solid rgba(8, 5, 34, 0.2);
+	border-radius: 0.5rem;
+	font-size: 1rem;
+}
+
+textarea {
+	padding: 1rem;
+	border: 1px solid rgba(8, 5, 34, 0.2);
+	border-radius: 0.5rem;
+	font-size: 1rem;
+}
+
+.tag {
+	font-size: 0.75rem;
+	background-color: rgba(44, 160, 255, 0.08);
+	padding: 4px 12px;
+	border-radius: 1rem;
+}
+
+h3 {
+	font-size: 22px;
+	margin-bottom: 0.5rem;
+}
+
+main.wrapper {
+	display: grid;
+	grid-template-columns: 1fr min(60rem, 100%) 1fr;
+
+	padding-top: 3rem;
+	padding-bottom: 12rem;
+}
+
+main.wrapper > * {
+	grid-column: 2;
+}
+
+.full-bleed {
+	width: 100%;
+	grid-column: 1 / 4 !important;
+	box-sizing: border-box !important;
+}
+
+select {
+	font-size: 1rem;
+}
